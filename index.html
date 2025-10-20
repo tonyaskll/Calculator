@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="icon" href="/favicon.ico">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Калькулятор</title>
+    <style scoped>
+.calculator {
+  width: 300px;
+  margin: 20px auto;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #87CEEB, #4682B4);
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.display {
+  background: #000;
+  color: white;
+  padding: 20px;
+  font-size: 1.8rem;
+  text-align: right;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  border: 2px solid #FF69B4;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+.buttons span {
+  display: contents;
+}
+
+.buttons button {
+  padding: 16px;
+  font-size: 1.3rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: linear-gradient(135deg, #FFB6C1, #FF69B4);
+  color: #333;
+  font-weight: bold;
+  transition: all 0.2s ease;
+  border: 1px solid #FF1493;
+}
+
+.buttons button:hover {
+  background: linear-gradient(135deg, #FF69B4, #FF1493);
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.buttons button:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+</style>
+  </head>
+  <body>
+    <div id="calculator"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
+ 
